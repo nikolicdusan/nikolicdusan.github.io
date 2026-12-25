@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savr: everything you saved, in one place</title>
+<meta name="description" content="Savr is an iPhone app that collects the posts you saved or liked on social networks, so you can search, tag and share them. No account, no servers: your library stays on your iPhone and in your own iCloud.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Savr: everything you saved, in one place">
+<meta property="og:description" content="Collect, search, tag and share the posts you saved on social networks.">
+<meta property="og:image" content="https://nikolicdusan.github.io/savr/icon.png">
+<meta property="og:url" content="https://nikolicdusan.github.io/savr/">
+<meta name="twitter:card" content="summary">
+<style>
+  :root {
+    --bg: #f6f3ee; --card: #ffffff; --text: #1a1917; --muted: #645f58;
+    --accent: #c93a1e; --line: #ddd7cd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141312; --card: #211f1d; --text: #f2eee7; --muted: #aca59b; --accent: #ff6b4a; --line: #3a3733; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 64px; }
+  a { color: var(--accent); }
+
+  .hero { text-align: center; margin-bottom: 48px; }
+  .hero img { width: 128px; height: 128px; border-radius: 28px; border: 1px solid var(--line); }
+  .hero h1 { font-size: 44px; line-height: 1.1; margin: 22px 0 8px; letter-spacing: -0.03em; }
+  .tagline { font-size: 22px; line-height: 1.35; margin: 0 auto 14px; max-width: 520px; font-weight: 600; }
+  .lede { color: var(--muted); max-width: 540px; margin: 0 auto; }
+  .soon { display: inline-block; margin-top: 24px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 600; font-size: 15px; }
+
+  .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0 0 56px; }
+  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } .hero h1 { font-size: 38px; } }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; }
+  .feature h3 { margin: 0 0 4px; font-size: 18px; letter-spacing: -0.01em; }
+  .feature p { margin: 0; color: var(--muted); font-size: 16px; }
+
+  h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; }
+  .section-lede { color: var(--muted); margin: 0 0 20px; }
+  .contact { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin-bottom: 28px; }
+  .contact p { margin: 0; }
+  .contact a { font-weight: 600; }
+
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; padding: 12px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p, details ol { margin: 0 0 14px; color: var(--muted); }
+  details li { margin: 4px 0; }
+  details strong { color: var(--text); }
+
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="Savr app icon: a red card on a stack of cards">
+    <h1>Savr</h1>
+    <p class="tagline">Everything you saved, in one place.</p>
+    <p class="lede">Savr is an iPhone app that collects the posts you saved or liked on social networks, so you can find them again: search, tag, sort into collections and share. No account, no ads, no tracking.</p>
+    <span class="soon">Coming to the App Store</span>
+  </section>
+
+  <section class="features" aria-label="Features">
+    <div class="feature"><h3>Save from any app</h3><p>Tap Share in Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Bluesky, Threads, Pinterest, Reddit or your browser, and choose Savr. Any link works.</p></div>
+    <div class="feature"><h3>Bring in what you already saved</h3><p>Import your saved posts from Instagram's own export file. Connect YouTube or Bluesky and your likes come in and stay up to date.</p></div>
+    <div class="feature"><h3>Find it again</h3><p>Search everything at once, add your own notes and tags, and filter by network.</p></div>
+    <div class="feature"><h3>Collections</h3><p>Group posts from different networks, put them in order, and share a collection as a simple list of links.</p></div>
+    <div class="feature"><h3>Private by design</h3><p>Your library lives on your iPhone and in your own iCloud. There are no servers of ours, so we never see it.</p></div>
+    <div class="feature"><h3>Yours to take with you</h3><p>Export the whole library to one file whenever you like, and restore from it later.</p></div>
+  </section>
+
+  <section id="support" aria-labelledby="support-title">
+    <h2 id="support-title">Help and support</h2>
+    <p class="section-lede">Questions, bugs or ideas? We read every message.</p>
+    <div class="contact"><p>Email <a href="mailto:daftkeed@gmail.com">daftkeed@gmail.com</a>. You'll usually hear back within two working days.</p></div>
+
+    <details>
+      <summary>How do I save a post?</summary>
+      <p>In the app where you see the post, tap <strong>Share</strong> and choose <strong>Savr</strong>. The post is saved at once, and you can add a note, tags or a collection right there. You can also copy a link and paste it in Savr.</p>
+    </details>
+    <details>
+      <summary>Savr isn't in the share sheet</summary>
+      <p>In the share sheet, scroll the row of apps to the end and tap <strong>More</strong>. Find Savr in the list and add it to your favourites. Some apps hide the system share sheet behind "Share to…" or "More".</p>
+    </details>
+    <details>
+      <summary>How do I import my saved posts from Instagram?</summary>
+      <ol>
+        <li>In Instagram, open Settings, then Accounts Center, then Your information and permissions.</li>
+        <li>Choose <strong>Download your information</strong>. Pick the format <strong>JSON</strong>, and only Saved if it lets you choose.</li>
+        <li>When Instagram says the file is ready, download it to Files.</li>
+        <li>In Savr, open <strong>Settings › Networks › Instagram</strong> and choose the file.</li>
+      </ol>
+      <p>Savr reads the file on your iPhone and shows what it found before anything is imported. Nothing is uploaded. Saved posts and saved collections come in; liked posts don't.</p>
+    </details>
+    <details>
+      <summary>How do I connect YouTube?</summary>
+      <p>In Savr, open <strong>Settings › Networks › YouTube</strong> and tap <strong>Connect YouTube</strong>. You sign in on Google's own page; Savr never sees your password and can only read. It shows your liked videos before importing them, and adds new likes while Savr is open.</p>
+      <p>YouTube doesn't give apps every liked video, and "Watch later" can't be read by any app. A video that is missing can be saved with Share.</p>
+      <p>To stop, tap <strong>Disconnect</strong> on the same screen. The videos already in your library stay.</p>
+    </details>
+    <details>
+      <summary>How do I connect Bluesky?</summary>
+      <p>In Savr, open <strong>Settings › Networks › Bluesky</strong>, type your handle and tap <strong>Find My Likes</strong>. Likes on Bluesky are public, so there is no sign-in and no password. Bookmarks aren't supported yet.</p>
+    </details>
+    <details>
+      <summary>Why do some posts show only a link?</summary>
+      <p>Some networks don't allow apps to keep a post's text or picture. Savr keeps the link, your note and your tags, and shows the post live from the network when you open it.</p>
+    </details>
+    <details>
+      <summary>How does my library get to my other devices?</summary>
+      <p>Through your own iCloud. Sign in with the same Apple Account on each device and keep iCloud on for Savr. Savr's Settings show whether it is up to date.</p>
+      <p>Before you switch iCloud off for Savr or sign out of iCloud, export your library first: iOS may remove an app's synced data from that iPhone.</p>
+    </details>
+    <details>
+      <summary>How do I keep a backup?</summary>
+      <p>In Savr's Settings, tap <strong>Export Library</strong> and save the file where you like. It holds every post, note, tag and collection. <strong>Restore from a File</strong> reads it back and adds what is missing. The file is plain text, so keep it somewhere private.</p>
+    </details>
+    <details>
+      <summary>I deleted something by mistake</summary>
+      <p>Open <strong>Settings › Recently Deleted</strong>. Deleted posts and collections are kept there for 30 days and can be restored.</p>
+    </details>
+    <details>
+      <summary>How do I delete everything?</summary>
+      <p>In Savr's Settings, choose <strong>Delete Everything</strong>. It empties your library on this iPhone, in iCloud and on your other devices, and disconnects YouTube and Bluesky. It can't be undone, so the screen offers an export first.</p>
+    </details>
+  </section>
+
+  <footer>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="mailto:daftkeed@gmail.com">Contact</a>
+    <span>© 2026 Savr</span>
+  </footer>
+</main>
+</body>
+</html>
