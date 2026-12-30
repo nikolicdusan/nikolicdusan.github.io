@@ -1,6 +1,7 @@
 // Fridgie. 1.0 is prepared but not on the App Store yet.
 // The app and App Store Connect still point at the old GitHub Pages project
-// (nikolicdusan.github.io/drawingstickers-site/...). `redirects` below writes stand-ins for
+// (nikolicdusan.github.io/drawingstickers-site/..., which GitHub forwards to
+// merglo.dev/drawingstickers-site/...). `redirects` below writes stand-ins for
 // those addresses into this site; they take over only if that old repository's Pages is
 // switched off. Until PRIVACY_POLICY_URL and App Store Connect are changed, leave it on.
 //
