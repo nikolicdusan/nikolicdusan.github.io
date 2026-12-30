@@ -3,7 +3,7 @@
 export default {
   // Where the site is published. Used for canonical links and social previews only;
   // every link inside the site is relative, so the pages work on any host or sub-path.
-  baseUrl: 'https://nikolicdusan.github.io',
+  baseUrl: 'https://merglo.dev',
 
   // The site is about the apps, not the person: no developer name anywhere on it.
   name: 'Apps',
